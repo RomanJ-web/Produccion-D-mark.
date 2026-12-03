@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentación del Sistema · D'MARK DG Producción</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="brand">D'MARK DG <span>· Arquitectura de Control de Producción</span></div>
+    <div class="status-pill">● Sincronización Cloud Activa</div>
+</header>
+
+<div class="container">
+
+    <section class="hero">
+        <h1>Mecanismo de Control en Planta (Tablet)</h1>
+        <p>
+            Sistema táctil diseñado para el registro de producción en tiempo real por módulo, referencia y operación. 
+            Optimizado para pantallas de operarios con sincronización automática en la nube y tolerancia a fallos de red.
+        </p>
+    </section>
+
+    <section class="tv-section">
+        <div class="tv-intro">
+            <span class="step-badge">Supervisión · Pantalla del Televisor</span>
+            <h2>Tablero de Eficiencia en Planta</h2>
+            <p>
+                Esto es lo que se muestra en el televisor para estar supervisando cómo va el trabajo. Se actualiza solo con lo que registran los operarios, de modo que el administrador y los supervisores ven la eficiencia, el avance del lote y el cumplimiento de la tarea sin tener que preguntar.
+            </p>
+        </div>
+
+        <div class="tv-frame">
+            <div class="tv-screen">
+
+                <div class="tv-head">
+                    <div class="tv-head-left">
+                        <span class="tv-module">Traseros</span>
+                        <span class="tv-state">SIN ACTIVIDAD</span>
+                        <span class="tv-ref">JNH 18326 · OP-2026-198 · 3 personas <small>(por confirmar)</small></span>
+                    </div>
+                    <div class="tv-head-right">
+                        <span class="tv-switch">← Cambiar pantalla</span>
+                        <span class="tv-clock">15:59</span>
+                    </div>
+                </div>
+
+                <div class="tv-grid">
+
+                    <div class="tv-card tv-eff">
+                        <div class="tv-card-title">Eficiencia</div>
+                        <div class="gauge-wrap">
+                            <svg viewBox="0 0 200 110" class="gauge-svg">
+                                <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="#bfdcd8" stroke-width="22"/>
+                                <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="#e07b2c" stroke-width="22" stroke-dasharray="208.6 251.3"/>
+                            </svg>
+                            <div class="gauge-num">83%</div>
+                        </div>
+                        <div class="tv-note">Minutos producidos ÷ minutos disponibles de la jornada</div>
+                    </div>
+
+                    <div class="tv-card tv-units">
+                        <div class="tv-card-title">Unidades de hoy vs tarea del día</div>
+                        <div class="tv-big-row"><span class="tv-lbl">Producidas</span><span class="tv-big blue">299</span><span class="tv-unit">unidades</span></div>
+                        <div class="tv-big-row"><span class="tv-lbl">Tarea del día</span><span class="tv-big green">362</span><span class="tv-unit">hasta ahora</span></div>
+                        <div class="tv-bar"><div class="tv-bar-fill red" style="width:83%"></div><div class="tv-bar-mark"></div></div>
+                        <div class="tv-bar-foot"><span class="tv-chip red">-63 vs tarea</span><span>83% de la tarea</span></div>
+                    </div>
+
+                    <div class="tv-card tv-lot">
+                        <div class="tv-card-title">Lote en curso</div>
+                        <div class="tv-lot-body">
+                            <div class="donut-wrap">
+                                <svg viewBox="0 0 100 100" class="donut-svg">
+                                    <circle cx="50" cy="50" r="40" fill="none" stroke="#dbe3ee" stroke-width="12"/>
+                                    <circle cx="50" cy="50" r="40" fill="none" stroke="#1d63dc" stroke-width="12" stroke-linecap="round" stroke-dasharray="140.7 251.3" transform="rotate(-90 50 50)"/>
+                                </svg>
+                                <div class="donut-text"><strong>56%</strong><span>avance</span></div>
+                            </div>
+                            <div class="tv-lot-info">
+                                <span class="tv-lbl">Faltan</span>
+                                <span class="tv-huge">231</span>
+                                <span class="tv-lot-sub"><strong>299</strong> hechas de <strong>530</strong> cortadas</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tv-card tv-refs">
+                        <div class="tv-card-title">Referencias de hoy</div>
+                        <div class="tv-refs-sub">Hoy: <strong>299</strong> unidades en <strong>1</strong> referencia</div>
+                        <div class="tv-ref-item">
+                            <div class="tv-ref-top"><strong>JNH 18326</strong><span class="tv-live">EN CURSO</span></div>
+                            <div class="tv-ref-mid"><span>Hoy <strong>299</strong></span><span>Hechas <strong>299</strong> / 530</span><span>Faltan <strong class="orange">231</strong></span></div>
+                            <div class="tv-bar small"><div class="tv-bar-fill blue" style="width:56%"></div></div>
+                        </div>
+                    </div>
+
+                    <div class="tv-card tv-min">
+                        <div class="tv-card-title">Minutos por unidad</div>
+                        <div class="tv-big-row"><span class="tv-lbl">SAM referencia</span><span class="tv-big green sm">4,14</span><span class="tv-unit">min / unidad</span></div>
+                        <div class="tv-bar"><div class="tv-bar-fill green" style="width:96%"></div></div>
+                        <div class="tv-big-row"><span class="tv-lbl">Real del módulo</span><span class="tv-big green sm">4,34</span><span class="tv-unit">min / unidad</span></div>
+                        <div class="tv-bar"><div class="tv-bar-fill green" style="width:100%"></div></div>
+                        <div class="tv-note left">Vas al ritmo o mejor que el estándar</div>
+                    </div>
+
+                    <div class="tv-card tv-week">
+                        <div class="tv-card-title">Producido vs tarea de la semana</div>
+                        <div class="tv-week-top">
+                            <div class="tv-legend">
+                                <span><i style="background:#7c6df0"></i>Tarea</span>
+                                <span><i style="background:#16a34a"></i>Cumplió</span>
+                                <span><i style="background:#e0a02c"></i>85–99 %</span>
+                                <span><i style="background:#d6334a"></i>Menos de 85 %</span>
+                            </div>
+                            <span class="tv-chip blue">Semana: 549 / 707 · efic. 78%</span>
+                        </div>
+                        <div class="week-chart">
+                            <div class="wk-day"><div class="wk-bars"><div class="wk-val zero">0</div></div><div class="wk-name">Lun</div></div>
+                            <div class="wk-day">
+                                <div class="wk-bars">
+                                    <div class="wk-col"><span class="wk-val t">345</span><div class="wk-bar task" style="height:100px"></div></div>
+                                    <div class="wk-col"><span class="wk-val r">250</span><div class="wk-bar prod red" style="height:72px"></div></div>
+                                </div>
+                                <div class="wk-name">Mar</div>
+                            </div>
+                            <div class="wk-day"><div class="wk-bars"><div class="wk-val zero">0</div></div><div class="wk-name">Mié</div></div>
+                            <div class="wk-day today">
+                                <div class="wk-bars">
+                                    <div class="wk-col"><span class="wk-val t">362</span><div class="wk-bar task" style="height:105px"></div></div>
+                                    <div class="wk-col"><span class="wk-val r">299</span><div class="wk-bar prod red" style="height:87px"></div></div>
+                                </div>
+                                <div class="wk-name">Jue · hoy</div>
+                            </div>
+                            <div class="wk-day"><div class="wk-bars"></div><div class="wk-name">Vie</div></div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="tv-foot">
+                    <div class="tv-others">
+                        <span class="tv-others-title">Eficiencia de los demás módulos</span>
+                        <span class="tv-pill">Delanteros <strong class="red-t">0%</strong></span>
+                        <span class="tv-pill">Ensamble <strong class="red-t">45%</strong></span>
+                        <span class="tv-pill">Terminación <strong class="red-t">0%</strong></span>
+                    </div>
+                    <span class="tv-shift">Jornada 07:00 – 16:24</span>
+                </div>
+
+            </div>
+        </div>
+
+        <ul class="tv-points">
+            <li><strong>Eficiencia en vivo</strong><span>Minutos producidos frente a los minutos disponibles de la jornada.</span></li>
+            <li><strong>Cumplimiento de la tarea</strong><span>Unidades de hoy contra la meta del día, con la diferencia exacta (<em>-63 vs tarea</em>).</span></li>
+            <li><strong>Lote y referencias</strong><span>Avance de la OP en curso y cuánto falta para cerrarla.</span></li>
+            <li><strong>Vista semanal y otros módulos</strong><span>Barras de lunes a viernes por color de cumplimiento y la eficiencia de los demás módulos.</span></li>
+        </ul>
+    </section>
+
+    <div class="mechanism-grid">
+        <div class="mech-card">
+            <h3>1. Cola de Envío Asíncrona</h3>
+            <p>Cada toque en pantalla se guarda localmente al instante y se envía en segundo plano (indicador <em>"Enviando..."</em> / <em>"Todo enviado ✓"</em>) sin bloquear al operario.</p>
+        </div>
+        <div class="mech-card">
+            <h3>2. Trazabilidad por Operario</h3>
+            <p>Al iniciar sesión, cada evento queda vinculado al código del operario, el módulo activo, la Orden de Producción (OP) y la operación específica.</p>
+        </div>
+        <div class="mech-card">
+            <h3>3. Cálculo de Eficiencia Real</h3>
+            <p>Cruza las unidades hechas frente a la meta diaria/tarea según el número de personas asignadas al módulo y descuenta los tiempos muertos en pausa.</p>
+        </div>
+        <div class="mech-card">
+            <h3>4. Control de Saldos de Lote</h3>
+            <p>Resta automáticamente cada prenda terminada del total cortado para mostrar en vivo cuántas unidades faltan para cerrar la OP.</p>
+        </div>
+    </div>
+
+    <section class="step-section">
+        <div class="step-info">
+            <span class="step-badge">Paso 1 · Inicio de Sesión</span>
+            <h2>Ingreso por Rol: Administrador u Operario</h2>
+            <p>
+                Es la primera pantalla del sistema. Según la credencial ingresada, la tablet o el computador abre una vista distinta: el administrador prepara la producción y el operario la ejecuta.
+            </p>
+            <ul class="feature-list">
+                <li>
+                    <strong>Selector de Rol</strong>
+                    <span>Dos botones grandes (<em>Administrador</em> / <em>Operario</em>) para que cada persona entre al flujo que le corresponde.</span>
+                </li>
+                <li>
+                    <strong>Credencial Personal</strong>
+                    <span>El operario ingresa su código; el administrador ingresa usuario y contraseña. Cada acción queda registrada con quien la hizo.</span>
+                </li>
+                <li>
+                    <strong>Redirección Automática</strong>
+                    <span>Si entra el administrador pasa al <strong>Panel de Administración</strong> (Paso 2). Si entra un operario pasa a la <strong>Selección de Módulo</strong> (Paso 3).</span>
+                </li>
+            </ul>
+        </div>
+
+        <div>
+            <div class="tablet-frame">
+                <div class="tablet-topbar">
+                    <span>D'MARK DG · Producción</span>
+                    <span class="sync-pill">Todo enviado ✓</span>
+                </div>
+                <div class="tablet-title">Iniciar sesión</div>
+
+                <div class="role-toggle">
+                    <div class="role-btn active" id="role-admin" onclick="setRol('admin')">🛠 Administrador</div>
+                    <div class="role-btn" id="role-oper" onclick="setRol('operario')">👷 Operario</div>
+                </div>
+
+                <div class="field-group" id="login-admin-fields">
+                    <label>Usuario</label>
+                    <div class="input-mock">admin</div>
+                    <label>Contraseña</label>
+                    <div class="input-mock">••••••••</div>
+                </div>
+                <div class="field-group" id="login-oper-fields" style="display:none;">
+                    <label>Código de operario</label>
+                    <div class="input-mock">OP-0457</div>
+                </div>
+
+                <div class="btn-login" id="btn-login">Ingresar como Administrador →</div>
+            </div>
+            <div class="demo-hint">👆 Alterna entre <strong>Administrador</strong> y <strong>Operario</strong> para ver cómo cambia el ingreso</div>
+        </div>
+    </section>
+
+    <section class="step-section reverse">
+        <div>
+            <div class="tablet-frame admin-frame">
+                <div class="tablet-topbar">
+                    <span>D'MARK DG · Administrador</span>
+                    <span class="sync-pill" id="admin-sync">Todo enviado ✓</span>
+                </div>
+                <div class="tablet-title">Registrar lote de producción</div>
+
+                <div class="admin-form">
+                    <div class="form-row">
+                        <div>
+                            <label>Referencia</label>
+                            <div class="input-mock" id="f-ref">JNH 07226</div>
+                        </div>
+                        <div>
+                            <label>Orden (OP)</label>
+                            <div class="input-mock" id="f-op">OP-2026-301</div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div>
+                            <label>Cantidad cortada</label>
+                            <div class="input-mock" id="f-cant">400</div>
+                        </div>
+                        <div>
+                            <label>Tiempo estándar (SAM)</label>
+                            <div class="input-mock">1.8 min</div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div>
+                            <label>Operación</label>
+                            <div class="input-mock" id="f-oper">Pegar bolsillo</div>
+                        </div>
+                        <div>
+                            <label>Módulo asignado</label>
+                            <div class="input-mock">Traseros</div>
+                        </div>
+                    </div>
+                    <div class="btn-add-lot" onclick="agregarLote()">+ Crear lote y enviar a planta</div>
+                </div>
+
+                <div class="admin-list-title">Lotes activos (<span id="admin-count">3</span>)</div>
+                <div id="admin-lots">
+                    <div class="lot-item">
+                        <div class="lot-ref"><span>JNH 07226</span><span class="lot-op-tag">Cerrar tiro</span></div>
+                        <div class="lot-meta">OP-2026-144 · cortadas 350 · Traseros</div>
+                    </div>
+                    <div class="lot-item">
+                        <div class="lot-ref"><span>JNH 18326</span><span class="lot-op-tag">Pegar bolsillo</span></div>
+                        <div class="lot-meta">OP-2026-198 · cortadas 530 · Traseros</div>
+                    </div>
+                    <div class="lot-item">
+                        <div class="lot-ref"><span>JNH 2246</span><span class="lot-op-tag">Presillar</span></div>
+                        <div class="lot-meta">OP-2026-227 · cortadas 620 · Traseros</div>
+                    </div>
+                </div>
+            </div>
+            <div class="demo-hint">👆 Toca <strong>Crear lote</strong> para ver cómo aparece en la lista</div>
+        </div>
+
+        <div class="step-info">
+            <span class="step-badge">Paso 2 · Administrador</span>
+            <h2>Panel de Administración de Lotes</h2>
+            <p>
+                Cuando ingresa el administrador, es quien alimenta el sistema: carga los lotes, las cantidades cortadas y las operaciones que luego verán los operarios en planta.
+            </p>
+            <ul class="feature-list">
+                <li>
+                    <strong>Registro de Lotes (OP)</strong>
+                    <span>Define la referencia y el número de Orden de Producción. Cada lote queda disponible de inmediato para su módulo.</span>
+                </li>
+                <li>
+                    <strong>Cantidades Cortadas</strong>
+                    <span>Es el total base del lote. Con él se calcula en vivo el saldo (<em>"faltan 231"</em>) que ve el operario.</span>
+                </li>
+                <li>
+                    <strong>Operaciones y Tiempo Estándar (SAM)</strong>
+                    <span>Asigna la operación (Pegar bolsillo, Cerrar tiro, Presillar…) y su SAM, que se usa para calcular la meta y la eficiencia.</span>
+                </li>
+                <li>
+                    <strong>Asignación de Módulo</strong>
+                    <span>Indica en qué módulo se ejecuta cada operación para que aparezca solo en la lista correcta del Paso 4.</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="step-section">
+        <div class="step-info">
+            <span class="step-badge">Paso 3 · Operario · Ubicación</span>
+            <h2>Selección de Módulo de Trabajo</h2>
+            <p>
+                Inmediatamente después de que el operario ingresa su código personal en el Paso 1, el sistema presenta la distribución de la planta en bloques táctiles de gran tamaño para evitar errores de pulsación.
+            </p>
+            <ul class="feature-list">
+                <li>
+                    <strong>Identificación del Puesto</strong>
+                    <span>Filtra únicamente las referencias y operaciones que corresponden al área seleccionada (Preparación, Ensamble o Terminación).</span>
+                </li>
+                <li>
+                    <strong>Código de Colores por Área</strong>
+                    <span>Diferencia visualmente los módulos de costura (azul) de las líneas de acabado y empaque (morado).</span>
+                </li>
+                <li>
+                    <strong>Sincronización en Segundo Plano</strong>
+                    <span>En la esquina superior derecha el sistema confirma si quedan registros pendientes de subir al servidor antes de cambiar de estación.</span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="tablet-frame">
+            <div class="tablet-topbar">
+                <span>D'MARK DG · Producción</span>
+                <span class="sync-pill sending">Enviando 2...</span>
+            </div>
+            <div class="tablet-title">¿En qué módulo estás?</div>
+            <div class="modules-grid">
+                <div class="mod-btn">Delanteros</div>
+                <div class="mod-btn">Traseros</div>
+                <div class="mod-btn">Ensamble 1</div>
+                <div class="mod-btn">Ensamble 2</div>
+                <div class="mod-btn purple">Terminación 1</div>
+                <div class="mod-btn purple">Terminación 2</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="step-section reverse">
+        <div class="tablet-frame">
+            <div class="tablet-topbar">
+                <span>D'MARK DG · Producción</span>
+                <span class="sync-pill">Todo enviado ✓</span>
+            </div>
+            <div class="tablet-title">Traseros · elige lote y operación</div>
+            <div class="search-mock">🔍 Buscar referencia u OP...</div>
+
+            <div class="lot-item">
+                <div class="lot-ref">
+                    <span>JNH 07226</span>
+                    <span class="lot-op-tag">Cerrar tiro</span>
+                </div>
+                <div class="lot-meta">OP-2026-144 · cortadas 350 · hechas 250 · <strong>faltan 100</strong></div>
+            </div>
+
+            <div class="lot-item selected">
+                <div class="lot-ref">
+                    <span>JNH 18326</span>
+                    <span class="lot-op-tag">Pegar bolsillo</span>
+                </div>
+                <div class="lot-meta">OP-2026-198 · cortadas 530 · hechas 299 · <strong>faltan 231</strong></div>
+            </div>
+
+            <div class="lot-item">
+                <div class="lot-ref">
+                    <span>JNH 2246</span>
+                    <span class="lot-op-tag">Presillar</span>
+                </div>
+                <div class="lot-meta">OP-2026-227 · cortadas 620 · hechas 0 · <strong>faltan 620</strong></div>
+            </div>
+
+            <div class="bottom-nav-mock">
+                <div class="nav-btn-mock">← Cambiar módulo</div>
+                <div class="nav-btn-mock">↻ Actualizar</div>
+            </div>
+        </div>
+
+        <div class="step-info">
+            <span class="step-badge">Paso 4 · Operario · Asignación de Tarea</span>
+            <h2>Elección de Lote (OP) y Operación</h2>
+            <p>
+                Una vez dentro del módulo, el operario visualiza la cola de órdenes activas asignadas a esa línea. Al seleccionar una tarjeta, define exactamente qué referencia y qué operación va a ejecutar.
+            </p>
+            <ul class="feature-list">
+                <li>
+                    <strong>Balance de Lote en Tiempo Real</strong>
+                    <span>Muestra cuántas prendas fueron cortadas, cuántas ya se procesaron en esa operación y el saldo exacto pendiente (<em>"faltan 231"</em>).</span>
+                </li>
+                <li>
+                    <strong>Vinculación de Operación Específica</strong>
+                    <span>Cada lote especifica la operación asignada (ej. <em>Pegar bolsillo, Cerrar tiro</em>), cargando automáticamente su tiempo estándar (SAM) para calcular la meta.</span>
+                </li>
+                <li>
+                    <strong>Buscador Rápido y Recarga</strong>
+                    <span>Permite filtrar por número de referencia o actualizar la lista si programación acaba de liberar una nueva orden de corte.</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="step-section">
+        <div class="step-info">
+            <span class="step-badge">Paso 5 · Operario · Ejecución y Conteo</span>
+            <h2>Contador Táctil con Control de Pausa</h2>
+            <p>
+                Es la pantalla principal durante el turno. Diseñada para operar sin mirar la pantalla con precisión: un botón verde ocupa el área central para sumar unidades con un solo toque, ahora complementado con el control de <strong>Pausa</strong>.
+            </p>
+            <ul class="feature-list">
+                <li>
+                    <strong>Panel de 4 Indicadores (KPIs)</strong>
+                    <span>Muestra unidades hechas en la operación, saldo restante del lote, avance frente a la meta del día (<em>299 / 358</em>) y porcentaje de eficiencia en vivo.</span>
+                </li>
+                <li>
+                    <strong>Botón de Pausa (Nuevo Control)</strong>
+                    <span>Congela el cronómetro de eficiencia y bloquea temporalmente el botón <strong>+1</strong> durante paradas de máquina, falta de insumo, cambio de hilo o descansos, evitando que caiga el indicador del operario.</span>
+                </li>
+                <li>
+                    <strong>Corrección y Cierres Seguros</strong>
+                    <span>Incluye <strong>Deshacer -1</strong> para corregir toques accidentales, <strong>Finalizar operación</strong> al completar el lote y <strong>Cerrar turno</strong> al terminar la jornada.</span>
+                </li>
+            </ul>
+        </div>
+
+        <div>
+            <div class="tablet-frame">
+                <div class="tablet-topbar">
+                    <span>D'MARK DG · Producción</span>
+                    <span class="sync-pill" id="demo-sync">Todo enviado ✓</span>
+                </div>
+                <div class="tablet-title" style="font-size:0.8rem;">Traseros · JNH 18326 · OP-2026-198 · 3 pers.</div>
+
+                <div class="kpi-row">
+                    <div class="kpi-box">
+                        <div class="num" id="kpi-hechas">299</div>
+                        <div class="lbl">Hechas (esta operación)</div>
+                    </div>
+                    <div class="kpi-box">
+                        <div class="num" id="kpi-faltan">231</div>
+                        <div class="lbl">Faltan del lote</div>
+                    </div>
+                    <div class="kpi-box">
+                        <div class="num" id="kpi-meta">299 / 358</div>
+                        <div class="lbl">Hoy / Tarea</div>
+                    </div>
+                    <div class="kpi-box">
+                        <div class="num" id="kpi-efic">84%</div>
+                        <div class="lbl">Eficiencia</div>
+                    </div>
+                </div>
+
+                <div class="big-plus-btn" id="btn-plus" onclick="sumarUno()">
+                    +1
+                </div>
+
+                <div class="controls-mid">
+                    <div class="btn-undo" onclick="restarUno()">↩ Deshacer -1</div>
+                    <div class="btn-pause" id="btn-pause" onclick="togglePausa()">⏸ Pausar</div>
+                </div>
+
+                <div class="controls-bottom">
+                    <div class="btn-finish">Finalizar operación</div>
+                    <div class="btn-close">Cerrar turno</div>
+                </div>
+            </div>
+            <div class="demo-hint">👆 Prueba tocar <strong>+1</strong>, <strong>Deshacer -1</strong> o <strong>Pausar</strong> en esta vista previa</div>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    Documentación funcional de interfaz · Sistema de Control de Confección D'MARK DG
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
