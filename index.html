@@ -9,21 +9,21 @@
 <body>
 
 <header>
-    <div class="brand">D'MARK DG <span>· Arquitectura de Control de Producción</span></div>
+    <div class="superior">D'MARK DG <span class="texto-superior">· Arquitectura de Control de Producción</span></div>
 </header>
 
 <div class="container">
 
-    <section class="hero">
-        <h1>Mecanismo de Control en Planta (Tablet)</h1>
-        <p>
+    <section class="Encabezado">
+        <h1 class="Encabezado1">Mecanismo de Control en Planta (Tablet)</h1>
+        <p class="New1">
             Sistema táctil diseñado para el registro de producción en tiempo real por módulo, referencia y operación. 
             Optimizado para pantallas de operarios con sincronización automática en la nube y tolerancia a fallos de red.
         </p>
     </section>
 
-    <section class="tv-section">
-        <div class="tv-intro">
+    <section class="tv-seccion">
+        <div class="tv-introduccion">
             <span class="step-badge">Supervisión · Pantalla del Televisor</span>
             <h2>Tablero de Eficiencia en Planta</h2>
             <p>
@@ -51,10 +51,6 @@
                     <div class="tv-card tv-eff">
                         <div class="tv-card-title">Eficiencia</div>
                         <div class="gauge-wrap">
-                            <svg viewBox="0 0 200 110" class="gauge-svg">
-                                <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="#bfdcd8" stroke-width="22"/>
-                                <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="#e07b2c" stroke-width="22" stroke-dasharray="208.6 251.3"/>
-                            </svg>
                             <div class="gauge-num">83%</div>
                         </div>
                         <div class="tv-note">Minutos producidos ÷ minutos disponibles de la jornada</div>
@@ -72,10 +68,7 @@
                         <div class="tv-card-title">Lote en curso</div>
                         <div class="tv-lot-body">
                             <div class="donut-wrap">
-                                <svg viewBox="0 0 100 100" class="donut-svg">
-                                    <circle cx="50" cy="50" r="40" fill="none" stroke="#dbe3ee" stroke-width="12"/>
-                                    <circle cx="50" cy="50" r="40" fill="none" stroke="#1d63dc" stroke-width="12" stroke-linecap="round" stroke-dasharray="140.7 251.3" transform="rotate(-90 50 50)"/>
-                                </svg>
+                                
                                 <div class="donut-text"><strong>56%</strong><span>avance</span></div>
                             </div>
                             <div class="tv-lot-info">
@@ -111,7 +104,7 @@
                             <div class="tv-legend">
                                 <span><i class="color-tarea"></i>Tarea</span>
                                 <span><i class="color-cumplio"></i>Cumplió</span>
-                                <span><i class="color-medio"></i>85–99 %</span>
+                                <span><i class="color-medio"></i>85/99 %</span>
                                 <span><i class="color-menos"></i>Menos de 85 %</span>
                             </div>
                             <span class="tv-chip blue">Semana: 549 / 707 · efic. 78%</span>
@@ -146,7 +139,7 @@
                         <span class="tv-pill">Ensamble <strong class="red-t">45%</strong></span>
                         <span class="tv-pill">Terminación <strong class="red-t">0%</strong></span>
                     </div>
-                    <span class="tv-shift">Jornada 07:00 – 16:24</span>
+                    <span class="tv-shift">Jornada 07:00 / 16:24</span>
                 </div>
 
             </div>
@@ -211,8 +204,8 @@
                 <div class="tablet-title">Iniciar sesión</div>
 
                 <div class="role-toggle">
-                    <div class="role-btn active" id="role-admin" onclick="setRol('admin')">🛠 Administrador</div>
-                    <div class="role-btn" id="role-oper" onclick="setRol('operario')">👷 Operario</div>
+                    <div class="role-btn active" id="role-admin" onclick="setRol('admin')"> Administrador</div>
+                    <div class="role-btn" id="role-oper" onclick="setRol('operario')"> Operario</div>
                 </div>
 
                 <div class="field-group" id="login-admin-fields">
@@ -228,7 +221,7 @@
 
                 <div class="btn-login" id="btn-login">Ingresar como Administrador →</div>
             </div>
-            <div class="demo-hint">👆 Alterna entre <strong>Administrador</strong> y <strong>Operario</strong> para ver cómo cambia el ingreso</div>
+            <div class="demo-hint"> Alterna entre <strong>Administrador</strong> y <strong>Operario</strong> para ver cómo cambia el ingreso</div>
         </div>
     </section>
 
@@ -291,7 +284,7 @@
                     </div>
                 </div>
             </div>
-            <div class="demo-hint">👆 Toca <strong>Crear lote</strong> para ver cómo aparece en la lista</div>
+            <div class="demo-hint"> Toca <strong>Crear lote</strong> para ver cómo aparece en la lista</div>
         </div>
 
         <div class="step-info">
@@ -323,7 +316,7 @@
 
     <section class="step-section">
         <div class="step-info">
-            <span class="step-badge">Paso 3 · Operario · Ubicación</span>
+            <span class="step-badge"> Operario - Escoger el modulo donde trabaja </span>
             <h2>Selección de Módulo de Trabajo</h2>
             <p>
                 Inmediatamente después de que el operario ingresa su código personal en el Paso 1, el sistema presenta la distribución de la planta en bloques táctiles de gran tamaño para evitar errores de pulsación.
@@ -333,10 +326,7 @@
                     <strong>Identificación del Puesto</strong>
                     <span>Filtra únicamente las referencias y operaciones que corresponden al área seleccionada (Preparación, Ensamble o Terminación).</span>
                 </li>
-                <li>
-                    <strong>Código de Colores por Área</strong>
-                    <span>Diferencia visualmente los módulos de costura (azul) de las líneas de acabado y empaque (morado).</span>
-                </li>
+               
                 <li>
                     <strong>Sincronización en Segundo Plano</strong>
                     <span>En la esquina superior derecha el sistema confirma si quedan registros pendientes de subir al servidor antes de cambiar de estación.</span>
@@ -401,7 +391,7 @@
         </div>
 
         <div class="step-info">
-            <span class="step-badge">Paso 4 · Operario · Asignación de Tarea</span>
+            <span class="step-badge"> Operario · Escoger operacion a ejecutar </span>
             <h2>Elección de Lote (OP) y Operación</h2>
             <p>
                 Una vez dentro del módulo, el operario visualiza la cola de órdenes activas asignadas a esa línea. Al seleccionar una tarjeta, define exactamente qué referencia y qué operación va a ejecutar.
@@ -425,7 +415,7 @@
 
     <section class="step-section">
         <div class="step-info">
-            <span class="step-badge">Paso 5 · Operario · Ejecución y Conteo</span>
+            <span class="step-badge"> · Contador operario </span>
             <h2>Contador Táctil con Control de Pausa</h2>
             <p>
                 Es la pantalla principal durante el turno. Diseñada para operar sin mirar la pantalla con precisión: un botón verde ocupa el área central para sumar unidades con un solo toque, ahora complementado con el control de <strong>Pausa</strong>.
@@ -487,7 +477,7 @@
                     <div class="btn-close">Cerrar turno</div>
                 </div>
             </div>
-            <div class="demo-hint">👆 Prueba tocar <strong>+1</strong>, <strong>Deshacer -1</strong> o <strong>Pausar</strong> en esta vista previa</div>
+            <div class="demo-hint"> Prueba tocar <strong>+1</strong>, <strong>Deshacer -1</strong> o <strong>Pausar</strong> en esta vista previa</div>
         </div>
     </section>
 
