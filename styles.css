@@ -90,10 +90,7 @@ header {
 }
 
 .mech-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 22px;
+    padding: 4px 0;
 }
 
 .mech-card h3 {
@@ -116,10 +113,6 @@ header {
     gap: 45px;
     align-items: center;
     margin-bottom: 85px;
-    background: rgba(21, 30, 50, 0.45);
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    padding: 35px;
 }
 
 .step-section.reverse {
@@ -163,14 +156,10 @@ header {
 }
 
 .feature-list li {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    padding: 12px 16px;
-    border-radius: 10px;
     font-size: 0.92rem;
 }
 
-.feature-list li strong {
+.feature-list li > strong {
     color: #fff;
     display: block;
     margin-bottom: 2px;
@@ -1017,10 +1006,6 @@ header {
 }
 
 .tv-points li {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    padding: 12px 16px;
-    border-radius: 10px;
     font-size: 0.92rem;
 }
 
